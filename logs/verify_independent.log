@@ -1,0 +1,5 @@
+=== Method 2 (verify_independent.py): Independent Coprime-Pair & Karp DP Audit ===
+[PASS] Independent coprime-pair E_c check (n<=15000 for c=2, |E_2|=8464; n<=12000 for c=3, 3/2, sqrt(2))
+[PASS] Independent Karp exact max-cycle-mean DP verified 27 (beta, a) cases (weak + strict beta=2 jump)
+[PASS] Independently audited all 14 prime witnesses (primality + exact inequalities + coprime-pair check + negative control)
+=== Method 2 COMPLETE in 0.26s ===

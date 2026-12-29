@@ -1,0 +1,24 @@
+=== Method 1 (verify_all.py): Exact Arithmetic & Constructive Verification ===
+[PASS] c=2 exhaustive (n<=60000): |E_2|=32869, checked 66846 (n,p^a) pairs, Theorem 2 equality exact
+[PASS] c=3 exhaustive (n<=30000): |E_3|=9732, checked 16601 (n,p^a) pairs, Theorem 2 equality exact
+[PASS] c=4 (composite) exhaustive (n<=30000): |E_4|=7157, checked 11015 pairs, Theorem 2 equality exact
+[PASS] c=sqrt(2) exhaustive (n<=50000): |E_sqrt(2)|=33006, checked 12465 even elements (k*=1 jump)
+[PASS] c=sqrt(3) exhaustive (n<=40000): |E_sqrt(3)|=22888, checked 3593 mults of 3 (k*=1 jump)
+[PASS] c=2^(1/3) exhaustive (n<=40000): |E_2^(1/3)|=29896, checked 12199 even elements (k*=2 jump)
+[PASS] c=3/2 (n<=25000, n=6 equality), Lemma 2 (p=2,3 and p=c^2), Theorem 4 towers: {10: 789, 21: 406, 93: 76, 111: 53, 903: 1, 230: 1}
+  [WITNESS] c=2.0000 p=2^1 (k*=1): Lambda*=2.000000, achieved=2.000100 (gap=1.00e-04)
+  [WITNESS] c=2.0000 p=3^1 (k*=1): Lambda*=2.449490, achieved=2.449590 (gap=1.00e-04)
+  [WITNESS] c=2.0000 p=3^2 (k*=1): Lambda*=2.620741, achieved=2.620808 (gap=6.67e-05)
+  [WITNESS] c=2.0000 p=5^1 (k*=2): Lambda*=2.114743, achieved=2.114755 (gap=1.25e-05)
+  [WITNESS] c=2.0000 p=5^2 (k*=2): Lambda*=2.154435, achieved=2.154451 (gap=1.67e-05)
+  [WITNESS] c=2.0000 p=7^1 (k*=2): Lambda*=2.300327, achieved=2.300352 (gap=2.50e-05)
+  [WITNESS] c=2.0000 p=11^1 (k*=3): Lambda*=2.109019, achieved=2.109035 (gap=1.67e-05)
+  [WITNESS] c=2.0000 p=13^1 (k*=3): Lambda*=2.168564, achieved=2.168581 (gap=1.67e-05)
+  [WITNESS] c=2.0000 p=17^1 (k*=4): Lambda*=2.015214, achieved=2.015226 (gap=1.25e-05)
+  [WITNESS] c=1.4142 p=2^1 (k*=1): Lambda*=1.681793, achieved=1.681893 (gap=1.00e-04)
+  [WITNESS] c=1.2599 p=2^1 (k*=2): Lambda*=1.334840, achieved=1.334890 (gap=5.00e-05)
+  [WITNESS] c=2.0000 prefix=[[3, 1]] p=31^1 (k*=1): Lambda*=3.692991, achieved=3.693041 (gap=5.00e-05)
+  [WITNESS] c=2.0000 prefix=[[3, 1]] p=37^1 (k*=2): Lambda*=2.457893, achieved=2.457918 (gap=2.50e-05)
+  [WITNESS] c=2.0000 prefix=[[3, 1]] p=7^1 (k*=1): Lambda*=2.545730, achieved=2.545780 (gap=5.00e-05)
+[PASS] All 2 positive controls and 4 negative controls passed cleanly
+=== Method 1 COMPLETE in 1.17s ===
